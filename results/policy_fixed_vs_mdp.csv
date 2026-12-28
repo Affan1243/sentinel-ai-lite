@@ -1,0 +1,3 @@
+policy,malicious_incidents,contained_incidents,false_isolations,missed_incidents,total_cost,mean_cost
+fixed_rule,23.0,21.0,6.0,2.0,770.0,15.4
+mdp_policy,23.0,22.0,0.0,1.0,494.0,9.88

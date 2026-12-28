@@ -1,0 +1,4 @@
+method,weighted_delay,unassigned,conflicts
+greedy,485.1,0.08,0.0
+csp,450.58,0.12,0.0
+ga,434.38,0.02,0.0
